@@ -16,6 +16,7 @@ I love exploring machine Learning, deep learning, and autonomous.
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![LangGrpah](https://img.shields.io/badge/LangGrpah-000000?style=for-the-badge&logo=LangGrpah&logoColor=white)
 
 **Database**
 
