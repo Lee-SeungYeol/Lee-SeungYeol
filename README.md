@@ -2,10 +2,10 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2f5cf6,100:7aa2ff&height=220&section=header&text=Lee%20SeungYeol&fontSize=56&fontAlignY=36&fontColor=ffffff&desc=AI%20Engineer%20%C2%B7%20LLM%20%C2%B7%20Agent%20%C2%B7%20Voice&descSize=20&descAlignY=56" width="100%"/>
 
-**LLM을 실제 업무와 서비스에 붙이는 AI 엔지니어**<br/>
+**API 호출에서 멈추지 않고, 모델을 직접 파인튜닝해 서비스에 올리는 AI 엔지니어**<br/>
 번역 SLM 파인튜닝 · 전화 상담 음성봇 · 업무용 AI Agent · 적대적 공격/방어 연구
 
-<a href="https://www.canva.com/d/ys4Ed76gFbA0EmN"><img src="https://img.shields.io/badge/Portfolio-2f5cf6?style=for-the-badge&logo=canva&logoColor=white"/></a>
+<a href="https://drive.google.com/file/d/1ev9FXvxEmZYm-FItxYzszd91xSX17sfp/view"><img src="https://img.shields.io/badge/Portfolio-2f5cf6?style=for-the-badge&logo=googledrive&logoColor=white"/></a>
 
 </div>
 
@@ -13,9 +13,10 @@
 
 ### 🙋‍♂️ About Me
 
-- 🔭 지금은 **사내 AI Agent**, **번역 SLM**, **전화 상담 음성봇**을 만들고 있어요.
+- 🔭 지금은 **번역 SLM**, **전화 상담 음성봇**, **사내 AI Agent**를 만들고 있어요.
 - 🧪 대학원에서 **자율주행·객체 탐지 모델의 적대적 공격과 방어**를 연구했고, 논문 5편(SCI 1, KCI 4)을 냈어요.
-- ⚙️ 모델을 학습하는 데서 끝내지 않고, **CPU 서빙·API·운영 화면 연동**까지 이어서 만드는 걸 좋아해요.
+- 🧠 상용 API만 쓰지 않고 **번역 모델·TTS·말 끝 판단 모델을 직접 파인튜닝**해요. 데이터 구성 → 학습 → loss·평가 지표로 비교 → 모델 선택까지 직접 해요.
+- ⚙️ 학습한 모델을 **양자화·CPU 서빙·운영 화면 연동**까지 이어서 실제 서비스에 올려요.
 
 ---
 
@@ -58,7 +59,6 @@
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![ROS2](https://img.shields.io/badge/ROS2-22314E?style=flat-square&logo=ros&logoColor=white)
 
 ---
 
@@ -68,7 +68,6 @@
 |---|---|
 | [Adversarial-Attacks-in-CARLA](https://github.com/Lee-SeungYeol/Adversarial-Attacks-in-CARLA) | CARLA 자율주행 시뮬레이터에서 적대적 공격·방어 실험 |
 | [AGV-deadlock-detection](https://github.com/Lee-SeungYeol/AGV-deadlock-detection) | 물류 AGV 교착 상태 탐지 |
-| [ros2_ws](https://github.com/Lee-SeungYeol/ros2_ws) | ROS2 작업 공간 |
 | [inkray-preview](https://github.com/Lee-SeungYeol/inkray-preview) | 위치 기반 뷰티샵 찾기 앱 UI 미리보기 |
 
 ---
@@ -116,6 +115,6 @@
 
 ### 🔗 Links
 
-- 📂 [Portfolio](https://www.canva.com/d/ys4Ed76gFbA0EmN)
+- 📂 [Portfolio](https://drive.google.com/file/d/1ev9FXvxEmZYm-FItxYzszd91xSX17sfp/view)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2ff,100:2f5cf6&height=100&section=footer" width="100%"/>
